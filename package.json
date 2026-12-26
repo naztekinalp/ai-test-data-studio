@@ -1,0 +1,16 @@
+{
+  "name": "ai-test-data-studio",
+  "version": "0.1.0",
+  "description": "AI-assisted realistic and risk-focused test data generation",
+  "scripts": {
+    "generate": "ts-node src/cli.ts",
+    "demo": "open index.html"
+  },
+  "keywords": ["qa", "test-data", "ai", "boundary", "fixtures"],
+  "author": "Naz Tekinalp",
+  "license": "MIT",
+  "devDependencies": {
+    "ts-node": "^10.9.0",
+    "typescript": "^5.0.0"
+  }
+}
